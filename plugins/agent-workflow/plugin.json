@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agent-workflow",
+  "version": "1.0.0",
+  "description": "17 skills. Agent workflow: proactive agency, unblocking, task contracts, preflight, mise en place, OODA lean loops, tool hygiene, untrusted-content quarantine, secret and PII hygiene, system improvement, skill authoring, porting, and library audits.",
+  "author": {
+    "name": "CatCorner22"
+  },
+  "license": "Proprietary",
+  "repository": "https://github.com/CatCorner22/New_Muse_Skills"
+}

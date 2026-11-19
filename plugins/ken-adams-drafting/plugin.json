@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ken-adams-drafting",
+  "version": "1.0.0",
+  "description": "9 skills. Ken Adams drafting: MSCD rule database (1,338 records) and checker, ambiguity rubric, one-way language, style lock, Adams-grade plain and brief writing, policy drafting, legal citation research, and evidence-built codes of ethics.",
+  "author": {
+    "name": "CatCorner22"
+  },
+  "license": "Proprietary",
+  "repository": "https://github.com/CatCorner22/New_Muse_Skills"
+}

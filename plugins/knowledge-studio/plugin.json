@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "knowledge-studio",
+  "version": "1.0.0",
+  "description": "3 skills. Source ingestion, living references, and idea maps: turn PDFs, pages, and notes into graded, cited knowledge files; keep a rule-organized living reference with stable IDs and regenerated indexes.",
+  "author": {
+    "name": "CatCorner22"
+  },
+  "license": "Proprietary",
+  "repository": "https://github.com/CatCorner22/New_Muse_Skills"
+}

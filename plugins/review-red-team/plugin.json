@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "review-red-team",
+  "version": "1.0.0",
+  "description": "11 skills. Review and red team: red-team campaigns, pre-mortems, the challenger, stress tests, progressive critique, focus groups, restraint passes, proofreading marks, root cause analysis, FMEA, after-action reviews.",
+  "author": {
+    "name": "CatCorner22"
+  },
+  "license": "Proprietary",
+  "repository": "https://github.com/CatCorner22/New_Muse_Skills"
+}

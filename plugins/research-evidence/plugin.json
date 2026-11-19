@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "research-evidence",
+  "version": "1.0.0",
+  "description": "13 skills. Research and evidence: exhaustive and investigative research, retrieval-first gates, source freshness and citation liveness, triangulation, statistics literacy, competing hypotheses, Bayesian updating, reference-class forecasting, causal inference.",
+  "author": {
+    "name": "CatCorner22"
+  },
+  "license": "Proprietary",
+  "repository": "https://github.com/CatCorner22/New_Muse_Skills"
+}

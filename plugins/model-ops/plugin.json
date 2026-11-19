@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "model-ops",
+  "version": "1.0.0",
+  "description": "8 skills. Model operations: model routing, long-context placement, prompt-cache prefixes, provider migration, rate-limit budgets, cost per task, model handoffs, output language lock.",
+  "author": {
+    "name": "CatCorner22"
+  },
+  "license": "Proprietary",
+  "repository": "https://github.com/CatCorner22/New_Muse_Skills"
+}

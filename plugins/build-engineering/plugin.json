@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "build-engineering",
+  "version": "1.0.0",
+  "description": "19 skills. Build engineering: deliverable-first, clean minimal code, stable architecture, real-time testing, UI/UX engineering, evidence-based UI design, visual build loops, verified retries, test-tamper audits, technical docs, DuckDB, PDF data extraction.",
+  "author": {
+    "name": "CatCorner22"
+  },
+  "license": "Proprietary",
+  "repository": "https://github.com/CatCorner22/New_Muse_Skills"
+}
