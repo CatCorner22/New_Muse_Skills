@@ -1,6 +1,6 @@
 # New_Muse_Skills
 
-A curated library of 113 agent skills in 12 plugins, packaged for Muse Code. Each plugin has a root `plugin.json` (Agent Plugins schema 1.0.0). Each skill folder holds `SKILL.md` plus its scripts, references, and `adapters/muse.md` where it has one.
+A curated library of 112 agent skills in 12 plugins, packaged for Muse Code. Each plugin has a root `plugin.json` (Agent Plugins schema 1.0.0). Each skill folder holds `SKILL.md` plus its scripts, references, and `adapters/muse.md` where it has one.
 
 Ken Adams drafting (`ken-adams-drafting`) and source ingestion and living references (`knowledge-studio`) are the core. `hinshitsu` (品質, quality) is the Japanese-themed quality plugin, version 3.1.0, Muse build.
 
@@ -34,7 +34,7 @@ bash scripts/check.sh   # muse skills validate on every skill, name/folder match
 | `model-ops` | 8 | cost-per-task-meter, long-context-placement, model-handoff-at-boundary, model-router, output-language-lock, prompt-cache-prefix-design, provider-migration-checklist, rate-limit-budgeter |
 | `muse-guardrails` | 8 | muse-abstention-recovery, muse-agent-action-gate, muse-api-integration-check, muse-benchmark-skepticism, muse-injection-hygiene, muse-long-session-hygiene, muse-privacy-minimization, muse-verification-pass |
 | `research-evidence` | 13 | bayesian-updating, causal-inference, citation-liveness-check, competing-hypotheses-analysis, compute-not-recall, exhaustive-research, investigative-research, reference-class-forecasting, retrieval-first-gate, source-freshness-check, statistical-literacy, survey-triangulation, temporal-grounding |
-| `review-red-team` | 11 | after-action-review, fmea, internal-focus-group, pre-mortem, progressive-resistance-critique, proofreading-marks, red-team-lead, restraint-pass, root-cause-analysis, stress-test-robustness, the-challenger |
+| `review-red-team` | 10 | after-action-review, fmea, internal-focus-group, pre-mortem, proofreading-marks, red-team-lead, restraint-pass, root-cause-analysis, stress-test-robustness, the-challenger |
 | `rumsfelds-binoculars` | 1 | rumsfelds-binoculars |
 
 ## Sources
