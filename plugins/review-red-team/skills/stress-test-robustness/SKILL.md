@@ -9,6 +9,7 @@ metadata:
       - "robustness validation"
       - "edge case draft"
       - "self critique"
+      - "progressive review"
       - "escalating critique"
     minScore: 6
 ---
